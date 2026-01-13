@@ -1,0 +1,14 @@
+gemini:
+  api:
+    key: AIzaSyB6vTuVo6L2pXnqlpzJzb6XbRfB3_tnil4
+    base-url: https://generativelanguage.googleapis.com/v1beta
+    model: gemini-2.5-flash
+    embedding-model: text-embedding-004
+
+rag:
+  chunk-size: 500
+  chunk-overlap: 50
+  top-k-results: 3
+
+pdf:
+  resource-path: sample-document.pdf
